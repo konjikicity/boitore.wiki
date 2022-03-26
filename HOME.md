@@ -35,6 +35,6 @@
 - `git checkout main` → `git pull`
 ### 9. ローカルで作業ブランチを削除する
 - `git branch -d 作業ブランチ名`
-### 10. PRをmergeした人がherokuへpushする
+### 10. PRをmerge後herokuへpushする
 - `git push heroku main`
 ### 11. 2~９の手順を繰り返す
