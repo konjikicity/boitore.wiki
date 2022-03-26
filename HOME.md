@@ -16,3 +16,20 @@
   - chore: ビルド、補助ツール、ライブラリ関連
 - コミットメッセージの末尾には`#issue番号`を付与する
 - `git commit -m "コミットメッセージ #issue番号"`
+### 4. eslint-vueを実行
+- `bundle exec rubocop -a`を実行。
+- 上記コマンドで修正できない場合はログを確認してから`bundle exec rubocop -A`
+- `-A`オプションつけても修正できない場合は手動で修正する。
+- 修正後の動作を確認する
+### 5. pushする
+### 6. プルリクエストを作成する
+- コメント欄に変更内容を記載する
+- コメント欄にclose #issue番号と書いて、merge時に対応するissueをクローズさせる
+- merge時には、リモートの作業ブランチは削除する
+### 7. ローカルでpullする
+- `git checkout main` → `git pull`
+### 8. ローカルで作業ブランチを削除する
+- `git branch -d 作業ブランチ名`
+### 9. PRをmergeした人がherokuへpushする
+- `git push heroku main`
+### 10. 2~９の手順を繰り返す
